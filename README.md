@@ -80,3 +80,9 @@ MagdyLoops is a 100% native Android application built with modern Android engine
 MagdyLoops operates **100% offline**. It requires no account, contains zero ads or analytics trackers, and uses Android's permissionless **System Photo Picker** (`PickVisualMedia`) so your personal photo library remains private.
 
 📄 Read the full **[Privacy Policy](PRIVACY_POLICY.md)**.
+
+---
+
+## Author
+
+Built by **Alexandru Mocanu** ([Mocanu Security & Dev](https://mocanusecdev.eu)).
